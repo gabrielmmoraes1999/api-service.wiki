@@ -1,6 +1,4 @@
-# 01: Inicio do Serviço
-
-### 1. Exemplo de inicio de serviço informando a classe e porta.
+# 1. Exemplo de inicio de serviço informando a classe e porta.
 * Nesse exemplo o serviço é iniciado usando a classe para se basear no proprio pacote para procurar os componentes declarados.
 * É necessario tambem informar a porta que o serviço deve ser iniciado, como de exemplo a porta 8080.
 
@@ -18,7 +16,7 @@ public class Main {
 }
 ```
 
-### 2. Exemplo de inicio de serviço informando a classe, porta e usando a anotação @ComponentScan.
+# 2. Exemplo de inicio de serviço informando a classe, porta e usando a anotação @ComponentScan.
 * Nesse exemplo o serviço é iniciado usando a classe para se basear no proprio pacote para procurar os componentes declarados.
 * É necessario tambem informar a porta que o serviço deve ser iniciado, como de exemplo a porta 8080.
 * Deve ser usando a notação @ComponentScan para informar os pacotes que deve ser procurar os componentes que estão em um pacote diferente da classe informada.
