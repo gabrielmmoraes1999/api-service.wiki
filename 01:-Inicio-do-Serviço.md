@@ -33,12 +33,7 @@ import io.github.gabrielmmoraes1999.apiservice.annotation.ComponentScan;
 public class Main {
 
     public static void main(String[] args) throws Exception {
-        //System.setProperty("org.eclipse.jetty.LEVEL", "OFF");
-
         ApplicationServer.run(Main.class, 8080);
-        System.out.println("Start Server");
-
-        ApplicationServer.stop();
     }
 
 }
